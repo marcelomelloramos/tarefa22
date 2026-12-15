@@ -1,0 +1,47 @@
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 65px 24px 85px;
+}
+
+.introduction {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tag {
+  color: #0d9488;
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.introduction h1 {
+  margin: 15px 0;
+  color: #123047;
+  font-size: clamp(32px, 5vw, 46px);
+}
+
+.introduction p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 40px 18px 60px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
